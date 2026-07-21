@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nexu Core | Tecnología & Servicio Técnico Especializado</title>
+  <meta name="description" content="Venta de PCs de alto rendimiento, Laptops, Impresoras y Servicio de Mantenimiento Preventivo y Correctivo en Bagua Grande, Amazonas.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Header / Navigation -->
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="#" class="nav__logo">
+        <span class="logo__icon"><i class="fa-solid fa-microchip"></i></span>
+        <span class="logo__text">NEXU<span class="highlight">CORE</span></span>
+      </a>
+
+      <div class="nav__menu" id="nav-menu">
+        <ul class="nav__list">
+          <li class="nav__item"><a href="#inicio" class="nav__link active-link">Inicio</a></li>
+          <li class="nav__item"><a href="#productos" class="nav__link">Productos</a></li>
+          <li class="nav__item"><a href="#servicios" class="nav__link">Servicios</a></li>
+          <li class="nav__item"><a href="#nosotros" class="nav__link">Nosotros</a></li>
+          <li class="nav__item"><a href="#contacto" class="nav__link">Contacto</a></li>
+        </ul>
+        <div class="nav__close" id="nav-close"><i class="fa-solid fa-xmark"></i></div>
+      </div>
+
+      <div class="nav__actions">
+        <a href="https://web.facebook.com/nexucore/" target="_blank" class="btn btn--outline btn--sm" title="Síguenos en Facebook">
+          <i class="fa-brands fa-facebook"></i> Facebook
+        </a>
+        <a href="https://wa.me/51973362039?text=Hola%20Nexu%20Core,%20deseo%20informaci%C3%B3n%20sobre%20sus%20productos%20y%20servicios" target="_blank" class="btn btn--primary btn--sm">
+          <i class="fa-brands fa-whatsapp"></i> Contactar
+        </a>
+        <div class="nav__toggle" id="nav-toggle"><i class="fa-solid fa-bars"></i></div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="main">
+    <!-- Hero Section -->
+    <section class="hero section" id="inicio">
+      <div class="hero__bg-glow"></div>
+      <div class="hero__container container grid">
+        <div class="hero__data">
+          <span class="hero__subtitle"><i class="fa-solid fa-bolt"></i> Tu Aliado Tecnológico de Confianza</span>
+          <h1 class="hero__title">Potencia y Tecnología a tu Alcance con <span class="text-gradient">Nexu Core</span></h1>
+          <p class="hero__description">
+            Especialistas en la venta de PCs Gamer y de Oficina, Laptops de última generación, Impresoras de alto rendimiento y Mantenimiento Técnico Preventivo y Correctivo integral.
+          </p>
+          <div class="hero__buttons">
+            <a href="#productos" class="btn btn--primary">
+              Ver Catálogo <i class="fa-solid fa-arrow-right"></i>
+            </a>
+            <a href="https://wa.me/51973362039?text=Hola%20Nexu%20Core,%20necesito%20mantenimiento%20para%20mi%20equipo" target="_blank" class="btn btn--outline">
+              <i class="fa-solid fa-wrench"></i> Solicitar Soporte
+            </a>
+          </div>
+          <div class="hero__features">
+            <div class="feature__item">
+              <i class="fa-solid fa-shield-halved"></i>
+              <span>Garantía Asegurada</span>
+            </div>
+            <div class="feature__item">
+              <i class="fa-solid fa-truck-fast"></i>
+              <span>Envíos & Entrega Rápida</span>
+            </div>
+            <div class="feature__item">
+              <i class="fa-solid fa-user-gear"></i>
+              <span>Técnicos Certificados</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero__visual">
+          <div class="hero__card-glass">
+            <div class="tech-badge"><i class="fa-solid fa-star"></i> Lo Nuevo</div>
+            <img src="https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=800&q=80" alt="PC Setup Nexu Core" class="hero__img">
+            <div class="hero__floating-tag">
+              <i class="fa-solid fa-screwdriver-wrench"></i>
+              <div>
+                <h4>Servicio Técnico</h4>
+                <p>Preventivo & Correctivo</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Categories / Products Section -->
+    <section class="products section" id="productos">
+      <div class="container">
+        <div class="section__header text-center">
+          <span class="section__subtitle">Lo mejor en tecnología</span>
+          <h2 class="section__title">Nuestros Productos Destacados</h2>
+        </div>
+
+        <div class="products__filters">
+          <button class="filter__btn active" data-filter="all">Todos</button>
+          <button class="filter__btn" data-filter="pc">Computadoras & PC Gamer</button>
+          <button class="filter__btn" data-filter="laptop">Laptops</button>
+          <button class="filter__btn" data-filter="impresora">Impresoras</button>
+        </div>
+
+        <div class="products__container grid" id="products-grid">
+          <!-- PC 1 -->
+          <div class="product__card" data-category="pc">
+            <div class="product__img-box">
+              <img src="https://images.unsplash.com/photo-1587202372634-32705e3bf49c?auto=format&fit=crop&w=600&q=80" alt="PC Gaming Nexu Master" class="product__img">
+              <span class="product__badge">Gamer / Pro</span>
+            </div>
+            <div class="product__content">
+              <h3 class="product__title">PC Gamer Nexu Ultra Core</h3>
+              <p class="product__desc">Procesador Intel i7 / Ryzen 7, 32GB RAM, 1TB SSD NVMe, Gráfica RTX 4070.</p>
+              <div class="product__footer">
+                <span class="product__price">Consultar Precio</span>
+                <a href="https://wa.me/51973362039?text=Hola%20Nexu%20Core,%20deseo%20cotizar%20la%20PC%20Gamer%20Nexu%20Ultra%20Core" target="_blank" class="product__btn">
+                  <i class="fa-brands fa-whatsapp"></i> Cotizar
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Laptop 1 -->
+          <div class="product__card" data-category="laptop">
+            <div class="product__img-box">
+              <img src="https://images.unsplash.com/photo-1603302576837-37561b2e2302?auto=format&fit=crop&w=600&q=80" alt="Laptop Asus ROG" class="product__img">
+              <span class="product__badge">Alta Gama</span>
+            </div>
+            <div class="product__content">
+              <h3 class="product__title">Laptop High Performance</h3>
+              <p class="product__desc">Pantalla 15.6" 144Hz, Intel i5 12va Gen, 16GB RAM, SSD 512GB Nvme.</p>
+              <div class="product__footer">
+                <span class="product__price">Consultar Precio</span>
+                <a href="https://wa.me/51973362039?text=Hola%20Nexu%20Core,%20deseo%20cotizar%20una%20Laptop%20High%20Performance" target="_blank" class="product__btn">
+                  <i class="fa-brands fa-whatsapp"></i> Cotizar
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Impresora 1 -->
+          <div class="product__card" data-category="impresora">
+            <div class="product__img-box">
+              <img src="https://images.unsplash.com/photo-1612815154858-60aa4c59eaa6?auto=format&fit=crop&w=600&q=80" alt="Impresora EcoTank" class="product__img">
+              <span class="product__badge">Multifuncional</span>
+            </div>
+            <div class="product__content">
+              <h3 class="product__title">Impresora Multifuncional Tinta Continua</h3>
+              <p class="product__desc">Impresión, escaneo y copia con conexión Wi-Fi de bajo costo por página.</p>
+              <div class="product__footer">
+                <span class="product__price">Consultar Precio</span>
+                <a href="https://wa.me/51973362039?text=Hola%20Nexu%20Core,%20deseo%20cotizar%20la%20Impresora%20Multifuncional" target="_blank" class="product__btn">
+                  <i class="fa-brands fa-whatsapp"></i> Cotizar
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- PC 2 -->
+          <div class="product__card" data-category="pc">
+            <div class="product__img-box">
+              <img src="https://images.unsplash.com/photo-1593640408182-31c70c8268f5?auto=format&fit=crop&w=600&q=80" alt="PC de Oficina" class="product__img">
+              <span class="product__badge">Oficina / Trabajo</span>
+            </div>
+            <div class="product__content">
+              <h3 class="product__title">PC Escritorio Nexu Workstation</h3>
+              <p class="product__desc">Procesador Intel i5 / Ryzen 5, 16GB RAM, SSD 512GB, ideal para oficina y estudio.</p>
+              <div class="product__footer">
+                <span class="product__price">Consultar Precio</span>
+                <a href="https://wa.me/51973362039?text=Hola%20Nexu%20Core,%20deseo%20cotizar%20la%20PC%20Escritorio%20Nexu%20Workstation" target="_blank" class="product__btn">
+                  <i class="fa-brands fa-whatsapp"></i> Cotizar
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Laptop 2 -->
+          <div class="product__card" data-category="laptop">
+            <div class="product__img-box">
+              <img src="https://images.unsplash.com/photo-1541807084-5c52b6b3adef?auto=format&fit=crop&w=600&q=80" alt="Laptop Ultrabook" class="product__img">
+              <span class="product__badge">Ultra Slim</span>
+            </div>
+            <div class="product__content">
+              <h3 class="product__title">Laptop Ultraligera Estudiantil</h3>
+              <p class="product__desc">Diseño delgado, batería de larga duración, pantalla FHD 14", 8GB RAM, SSD 256GB.</p>
+              <div class="product__footer">
+                <span class="product__price">Consultar Precio</span>
+                <a href="https://wa.me/51973362039?text=Hola%20Nexu%20Core,%20deseo%20cotizar%20la%20Laptop%20Ultraligera" target="_blank" class="product__btn">
+                  <i class="fa-brands fa-whatsapp"></i> Cotizar
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Impresora 2 -->
+          <div class="product__card" data-category="impresora">
+            <div class="product__img-box">
+              <img src="https://images.unsplash.com/photo-1563770660941-20978e870e26?auto=format&fit=crop&w=600&q=80" alt="Impresora Laser" class="product__img">
+              <span class="product__badge">Láser Empresarial</span>
+            </div>
+            <div class="product__content">
+              <h3 class="product__title">Impresora Láser Monocromática</h3>
+              <p class="product__desc">Alta velocidad de impresión para oficinas de alto volumen con tóner rendidor.</p>
+              <div class="product__footer">
+                <span class="product__price">Consultar Precio</span>
+                <a href="https://wa.me/51973362039?text=Hola%20Nexu%20Core,%20deseo%20cotizar%20la%20Impresora%20L%C3%A1ser" target="_blank" class="product__btn">
+                  <i class="fa-brands fa-whatsapp"></i> Cotizar
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services section" id="servicios">
+      <div class="container">
+        <div class="section__header text-center">
+          <span class="section__subtitle">Soporte Técnico de Alto Nivel</span>
+          <h2 class="section__title">Mantenimiento Preventivo & Correctivo</h2>
+          <p class="section__description">
+            En Nexu Core aseguramos que tus equipos trabajen con el 100% de su rendimiento. Diagnóstico preciso y reparación experta.
+          </p>
+        </div>
+
+        <div class="services__grid grid">
+          <!-- Service 1 -->
+          <div class="service__card">
+            <div class="service__icon">
+              <i class="fa-solid fa-broom"></i>
+            </div>
+            <h3 class="service__title">Mantenimiento Preventivo</h3>
+            <p class="service__desc">
+              Limpieza profunda física y de componentes internos, cambio de pasta térmica de alta conductividad, optimización de sistema operativo y eliminación de virus.
+            </p>
+            <ul class="service__list">
+              <li><i class="fa-solid fa-circle-check"></i> Limpieza de polvo & fans</li>
+              <li><i class="fa-solid fa-circle-check"></i> Cambio de Pasta Térmica</li>
+              <li><i class="fa-solid fa-circle-check"></i> Optimización de velocidad</li>
+            </ul>
+            <a href="https://wa.me/51973362039?text=Hola%20Nexu%20Core,%20requiero%20Mantenimiento%20Preventivo" target="_blank" class="btn btn--outline btn--block">
+              Agendar Mantenimiento
+            </a>
+          </div>
+
+          <!-- Service 2 -->
+          <div class="service__card service__card--featured">
+            <div class="service__badge">Más Solicitado</div>
+            <div class="service__icon">
+              <i class="fa-solid fa-laptop-medical"></i>
+            </div>
+            <h3 class="service__title">Mantenimiento Correctivo</h3>
+            <p class="service__desc">
+              Reparación de fallas de hardware y software, reemplazo de pantallas, teclados, discos duros dañados, formateo e instalación de licencias y software técnico.
+            </p>
+            <ul class="service__list">
+              <li><i class="fa-solid fa-circle-check"></i> Diagnóstico de fallas en placa</li>
+              <li><i class="fa-solid fa-circle-check"></i> Reparación y cambio de repuestos</li>
+              <li><i class="fa-solid fa-circle-check"></i> Recuperación de archivos/datos</li>
+            </ul>
+            <a href="https://wa.me/51973362039?text=Hola%20Nexu%20Core,%20requiero%20Mantenimiento%20Correctivo%20para%20un%20equipo%20da%C3%B1ado" target="_blank" class="btn btn--primary btn--block">
+              Solicitar Reparación
+            </a>
+          </div>
+
+          <!-- Service 3 -->
+          <div class="service__card">
+            <div class="service__icon">
+              <i class="fa-solid fa-print"></i>
+            </div>
+            <h3 class="service__title">Mantenimiento de Impresoras</h3>
+            <p class="service__desc">
+              Limpieza e insuflado de cabezales, destape de inyectores, desatasco de papel, reemplazo de almohadillas y reseteo de contadores.
+            </p>
+            <ul class="service__list">
+              <li><i class="fa-solid fa-circle-check"></i> Limpieza de inyectores</li>
+              <li><i class="fa-solid fa-circle-check"></i> Reseteo de contador/almohadillas</li>
+              <li><i class="fa-solid fa-circle-check"></i> Reparación de sistema de tinta</li>
+            </ul>
+            <a href="https://wa.me/51973362039?text=Hola%20Nexu%20Core,%20requiero%20servicio%20para%20mi%20impresora" target="_blank" class="btn btn--outline btn--block">
+              Soporte Impresoras
+            </a>
+          </div>
+        </div>
+
+        <!-- Interactive Calculator/Quote Assistant -->
+        <div class="quote__box">
+          <div class="quote__content text-center">
+            <h3>¿Tu computadora funciona lenta o calienta demasiado?</h3>
+            <p>Escríbenos directamente por WhatsApp a nuestro número <strong>973362039</strong> y recibe un diagnóstico preliminar sin costo.</p>
+            <a href="https://wa.me/51973362039?text=Hola%20Nexu%20Core,%20mi%20equipo%20presenta%20fallas%20y%20deseo%20un%20diagn%C3%B3stico" target="_blank" class="btn btn--whatsapp btn--lg">
+              <i class="fa-brands fa-whatsapp"></i> Hablar con un Técnico Ahora
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about section" id="nosotros">
+      <div class="container grid about__container">
+        <div class="about__img-wrapper">
+          <img src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80" alt="Técnico Nexu Core trabajando" class="about__img">
+          <div class="about__experience">
+            <span class="exp__number">100%</span>
+            <span class="exp__title">Garantía en Servicio</span>
+          </div>
+        </div>
+        <div class="about__data">
+          <span class="section__subtitle">Sobre Nexu Core</span>
+          <h2 class="section__title">Tu Centro Tecnológico en Bagua Grande</h2>
+          <p class="about__text">
+            En <strong>Nexu Core</strong> nos apasiona la tecnología. Nos dedicamos a proveer equipamiento informático de la más alta calidad y un soporte técnico especializado para familias, profesionales y empresas en Bagua Grande y la región Amazonas.
+          </p>
+          <div class="about__stats grid">
+            <div class="stat__item">
+              <i class="fa-solid fa-desktop"></i>
+              <h4>Venta de Hardware</h4>
+              <p>Equipos originales con garantía.</p>
+            </div>
+            <div class="stat__item">
+              <i class="fa-solid fa-gears"></i>
+              <h4>Servicio Especializado</h4>
+              <p>Reparaciones con repuestos de calidad.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Location Section -->
+    <section class="contact section" id="contacto">
+      <div class="container">
+        <div class="section__header text-center">
+          <span class="section__subtitle">Ubícanos y Contáctanos</span>
+          <h2 class="section__title">Estamos para Atenderte</h2>
+        </div>
+
+        <div class="contact__grid grid">
+          <!-- Contact Info -->
+          <div class="contact__info">
+            <div class="info__card">
+              <div class="info__icon"><i class="fa-brands fa-facebook-f"></i></div>
+              <div>
+                <h3>Página Oficial de Facebook</h3>
+                <p>@nexucore</p>
+                <a href="https://web.facebook.com/nexucore/" target="_blank" class="info__link">Visitar nuestra página de Facebook &rarr;</a>
+              </div>
+            </div>
+
+            <div class="info__card">
+              <div class="info__icon"><i class="fa-solid fa-phone"></i></div>
+              <div>
+                <h3>Teléfono / WhatsApp</h3>
+                <p>973362039</p>
+                <a href="https://wa.me/51973362039" target="_blank" class="info__link">Enviar mensaje por WhatsApp &rarr;</a>
+              </div>
+            </div>
+
+            <div class="info__card">
+              <div class="info__icon"><i class="fa-solid fa-location-dot"></i></div>
+              <div>
+                <h3>Dirección</h3>
+                <p>Av. Chachapoyas 1890</p>
+                <p class="subtext">Bagua Grande - Utcubamba - Amazonas</p>
+              </div>
+            </div>
+
+            <div class="info__card">
+              <div class="info__icon"><i class="fa-solid fa-clock"></i></div>
+              <div>
+                <h3>Horarios de Atención</h3>
+                <p>Lunes a Sábado: 8:00 AM - 7:30 PM</p>
+                <p class="subtext">Atención presencial y soporte remoto</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Form / Direct Message -->
+          <div class="contact__form-box">
+            <h3>Envíanos una Consulta Directa</h3>
+            <form id="contact-form" class="contact__form">
+              <div class="form__group">
+                <label for="name">Nombre Completo</label>
+                <input type="text" id="name" required placeholder="Ej. Juan Pérez">
+              </div>
+
+              <div class="form__group">
+                <label for="service-type">¿En qué estás interesado?</label>
+                <select id="service-type" required>
+                  <option value="Venta de PC / Gaming">Venta de PC / Gaming</option>
+                  <option value="Venta de Laptop">Venta de Laptop</option>
+                  <option value="Venta de Impresora">Venta de Impresora</option>
+                  <option value="Mantenimiento Preventivo">Mantenimiento Preventivo</option>
+                  <option value="Mantenimiento Correctivo">Mantenimiento Correctivo</option>
+                  <option value="Otro">Otro servicio</option>
+                </select>
+              </div>
+
+              <div class="form__group">
+                <label for="message">Detalle o Mensaje</label>
+                <textarea id="message" rows="4" required placeholder="Describe lo que necesitas o el problema de tu equipo..."></textarea>
+              </div>
+
+              <button type="submit" class="btn btn--primary btn--block">
+                <i class="fa-brands fa-whatsapp"></i> Enviar a WhatsApp Nexu Core
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__container grid">
+      <div class="footer__content">
+        <a href="#" class="footer__logo">
+          <i class="fa-solid fa-microchip"></i> NEXU<span class="highlight">CORE</span>
+        </a>
+        <p class="footer__text">
+          Venta de computadoras, laptops, impresoras y servicio técnico de mantenimiento preventivo y correctivo en Bagua Grande, Amazonas.
+        </p>
+      </div>
+
+      <div class="footer__content">
+        <h3 class="footer__title">Enlaces Rápidos</h3>
+        <ul class="footer__links">
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#productos">Productos</a></li>
+          <li><a href="#servicios">Mantenimiento</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__content">
+        <h3 class="footer__title">Contacto & Redes</h3>
+        <ul class="footer__contact">
+          <li><i class="fa-solid fa-phone"></i> 973362039</li>
+          <li><i class="fa-solid fa-location-dot"></i> Av. Chachapoyas 1890, Bagua Grande</li>
+          <li><i class="fa-brands fa-facebook"></i> <a href="https://web.facebook.com/nexucore/" target="_blank" style="color: var(--primary-color);">facebook.com/nexucore</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer__bottom container text-center">
+      <p>&copy; 2026 Nexu Core. Todos los derechos reservados. Tecnología & Mantenimiento Especializado.</p>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/51973362039?text=Hola%20Nexu%20Core,%20deseo%20informaci%C3%B3n" class="whatsapp-float" target="_blank" title="Contactar por WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
